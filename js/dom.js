@@ -1,5 +1,3 @@
-// DOM and canvas helpers.
-
 function el(tag, text, cls) {
     let n = document.createElement(tag);
     if (text !== undefined)

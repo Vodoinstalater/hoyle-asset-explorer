@@ -1,5 +1,3 @@
-// Browser-native WebM recorder.
-
 async function video(cs, fps) {
     if (!window.MediaRecorder || !HTMLCanvasElement.prototype.captureStream)
         throw Error('WebM recording unavailable in this browser');

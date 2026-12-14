@@ -1,5 +1,3 @@
-// Asset classification, sorting, filtering, import and library rendering.
-
 function group(a) {
     if (a.error)
         return 'error';

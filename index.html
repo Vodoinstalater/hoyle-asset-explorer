@@ -3,21 +3,13 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hoyle Asset Studio</title>
+    <title>Hoyle Asset Explorer</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <header>
         <div>
-            <h1>
-                Hoyle Asset Studio
-                <small>
-                    v7.1
-                </small>
-            </h1>
-            <small>
-                Offline texture library · Original sprites &amp; reconstructed animation
-            </small>
+            <h1>Hoyle Asset Explorer</h1>
         </div>
         <div class="toolbar">
             <select aria-label="Export format" id="format">
@@ -25,7 +17,7 @@
                     PNG frames
                 </option>
                 <option value="webp">
-                    WebP frames (lossless where supported)
+                    WebP frames
                 </option>
                 <option value="sheet">
                     PNG sprite sheet
@@ -41,10 +33,10 @@
                 </option>
             </select>
             <button class="primary" id="all">
-                Export all ZIP
+                Export all (ZIP)
             </button>
             <button id="selected">
-                Export checked ZIP
+                Export checked (ZIP)
             </button>
         </div>
     </header>
@@ -120,15 +112,15 @@
         </aside>
         <section id="detail">
             <h2>
-                Open your texture collection
+                No file selected
             </h2>
             <p class="muted">
-                Select an asset to inspect frames and preview an animation.
+                Open a TEX file or folder to get started.
             </p>
         </section>
     </main>
     <footer>
-        Animation order follows file order; playback speed is user-selected, not recovered from the original MOV. Run type 16 rendering remains provisional. GIF uses binary transparency; WebM uses a solid background.
+        Animation timing is estimated. Run type 16 is experimental.
     </footer>
 
     <script src="js/decoder.js"></script>

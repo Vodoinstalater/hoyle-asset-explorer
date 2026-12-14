@@ -1,5 +1,3 @@
-// Fixed-size preview and playback controls.
-
 function stop() {
     if (timer !== null)
         clearInterval(timer);
@@ -12,7 +10,7 @@ function detail() {
     root.replaceChildren();
     let a = active;
     if (!a) {
-        root.append(el('h2', 'Open your texture collection'));
+        root.append(el('h2', 'No file selected'));
         return;
     }
     root.append(el('h2', a.name));
@@ -104,7 +102,7 @@ function detail() {
     panel.append(bar, stage, info);
     let exportBtn = el('button', 'Export this asset');
     exportBtn.onclick = () => exportAssets([a]);
-    panel.append(el('p', group(a) === 'sequence' ? 'Uniform dimensions: possible animation or UI states.' : 'Mixed sprites: preview is experimental; alignment and layering are not reconstructed.', 'muted'), exportBtn);
+    panel.append(el('p', group(a) === 'sequence' ? 'Frames have matching dimensions.' : 'Original sprite alignment and layering are not reconstructed.', 'muted'), exportBtn);
     root.append(panel);
     show(a.first);
     let grid = el('div', undefined, 'grid');

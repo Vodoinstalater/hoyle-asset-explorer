@@ -1,5 +1,3 @@
-// Filename, image encoding, download and frame alignment helpers.
-
 function base(a) {
     return a.name.replace(/\.tex$/i, '').replace(/[^a-zA-Z0-9_.-]+/g, '_');
 }

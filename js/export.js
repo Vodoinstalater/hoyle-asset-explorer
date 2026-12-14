@@ -1,5 +1,3 @@
-// Bulk export and metadata sidecars.
-
 async function exportAssets(items) {
     if (busy || !items.length)
         return;
