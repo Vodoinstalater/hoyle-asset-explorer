@@ -21,7 +21,8 @@ Everything runs locally in your browser. No installation, external dependencies 
 
 ## Compatibility
 
-Currently developed for Hoyle Board Games 2008. Compatibility with other Hoyle releases remains untested.
+Currently developed for Hoyle Board Games 2008. Judging that 2013 is just same release with different UI,
+I feel like it would work on almost all *modern* releases from 2000 and above.
 
 Support for POD, PRF, FAC, VOC, CDS and CLC formats may be added in the future.
 
