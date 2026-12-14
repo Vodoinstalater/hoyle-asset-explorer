@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hoyle Asset Studio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h1>
+                Hoyle Asset Studio
+                <small>
+                    v7.1
+                </small>
+            </h1>
+            <small>
+                Offline texture library · Original sprites &amp; reconstructed animation
+            </small>
+        </div>
+        <div class="toolbar">
+            <select aria-label="Export format" id="format">
+                <option value="png">
+                    PNG frames
+                </option>
+                <option value="webp">
+                    WebP frames (lossless where supported)
+                </option>
+                <option value="sheet">
+                    PNG sprite sheet
+                </option>
+                <option value="gif">
+                    Animated GIF
+                </option>
+                <option value="webm">
+                    WebM video
+                </option>
+                <option value="tex">
+                    Original TEX
+                </option>
+            </select>
+            <button class="primary" id="all">
+                Export all ZIP
+            </button>
+            <button id="selected">
+                Export checked ZIP
+            </button>
+        </div>
+    </header>
+    <p id="progress" role="status">
+    </p>
+    <main>
+        <aside>
+            <div id="drop">
+                <button id="choose">
+                    Add TEX files
+                </button>
+                <button id="folder">
+                    Folder
+                </button>
+                <input accept=".tex" hidden="" id="files" multiple="" type="file"/>
+                <input hidden="" id="folders" multiple="" type="file" webkitdirectory=""/>
+                <p class="muted">
+                    or drop files here
+                </p>
+            </div>
+            <input id="search" placeholder="Search filename / source…"/>
+            <div class="toolbar">
+                <select id="sort">
+                    <option value="name">
+                        Name A–Z
+                    </option>
+                    <option value="count">
+                        Frame count ↓
+                    </option>
+                    <option value="size">
+                        File size ↓
+                    </option>
+                    <option value="source">
+                        Source name
+                    </option>
+                    <option value="type">
+                        Asset group
+                    </option>
+                </select>
+                <select id="filter">
+                    <option value="all">
+                        All assets
+                    </option>
+                    <option value="single">
+                        Single image
+                    </option>
+                    <option value="sequence">
+                        Uniform frames
+                    </option>
+                    <option value="mixed">
+                        Mixed sprites
+                    </option>
+                    <option value="error">
+                        Errors
+                    </option>
+                </select>
+            </div>
+            <div class="toolbar">
+                <button id="check">
+                    Check visible
+                </button>
+                <button id="uncheck">
+                    Uncheck all
+                </button>
+                <button id="clear">
+                    Clear
+                </button>
+            </div>
+            <small id="stats">
+            </small>
+            <div id="library">
+            </div>
+        </aside>
+        <section id="detail">
+            <h2>
+                Open your texture collection
+            </h2>
+            <p class="muted">
+                Select an asset to inspect frames and preview an animation.
+            </p>
+        </section>
+    </main>
+    <footer>
+        Animation order follows file order; playback speed is user-selected, not recovered from the original MOV. Run type 16 rendering remains provisional. GIF uses binary transparency; WebM uses a solid background.
+    </footer>
+
+    <script src="js/decoder.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/dom.js"></script>
+    <script src="js/library.js"></script>
+    <script src="js/preview.js"></script>
+    <script src="js/export-utils.js"></script>
+    <script src="js/gif.js"></script>
+    <script src="js/video.js"></script>
+    <script src="js/zip.js"></script>
+    <script src="js/export.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
